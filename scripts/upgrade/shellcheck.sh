@@ -3,7 +3,11 @@ set -eu
 # shellcheck source=_lib.sh
 . "$(dirname "$(realpath "$0")")/_lib.sh"
 
-version=$(gh_latest_tag koalaman/shellcheck)
+if [ -z "$1" ]; then
+    version=$(gh_latest_tag koalaman/shellcheck)
+else
+    version="$1"
+fi
 version_num=$(echo "$version" | sed s/^v//)
 
 if shellcheck --version | grep -qF "version: $version_num"; then
