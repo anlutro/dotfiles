@@ -9,9 +9,9 @@ if [ ! -d $HOME/.local ]; then
     mkdir -p $HOME/.local
     chmod 700 $HOME/.local
 fi
-if [ ! -d $HOME/.local/bin ]; then
-    mkdir -p $HOME/.local/bin
-fi
+mkdir -p $HOME/.local/bin
+mkdir -p $HOME/documents
+mkdir -p $HOME/documents/screenshots
 bindir=$HOME/.local/bin
 root=$(dirname "$(realpath "$0")")
 configs=$root/configs
