@@ -204,8 +204,8 @@ install_nano() {
     ln -sf $configs/nanorc $HOME/.nanorc
 }
 
-install_python() {
-    ln -sf $scripts/templ.py $bindir/templ
+install_ranger() {
+    ln -sfT $configs/ranger $HOME/.config/ranger
 }
 
 install_rg() {
@@ -410,7 +410,6 @@ install moc mocp
 install mpv
 install mutt
 install nano
-install python python3
 install rg
 install rofi
 install streamlink
@@ -418,6 +417,7 @@ install subl
 install taskwarrior task
 install tmux
 install urxvt
+install ranger
 install vim
 install nvim
 install vscode code
